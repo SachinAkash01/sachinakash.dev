@@ -3,15 +3,16 @@ import { Menu, TerminalSquare, X } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import { BrandMark } from "./BrandMark";
 
-const navigation = [
-  ["About", "about"],
-  ["Experience", "experience"],
-  ["Projects", "projects"],
-  ["Skills", "skills"],
-  ["Services", "services"],
-  ["Education", "education"],
-  ["Books", "books"],
-  ["Contact", "contact"],
+/** Menu items: a section of the home page, or (with `page`) its own page. */
+const navigation: Array<{ label: string; id: string; page?: string }> = [
+  { label: "About", id: "about" },
+  { label: "Experience", id: "experience" },
+  { label: "Projects", id: "projects" },
+  { label: "Skills", id: "skills" },
+  { label: "Services", id: "services", page: "/services" },
+  { label: "Education", id: "education" },
+  { label: "Books", id: "books" },
+  { label: "Contact", id: "contact" },
 ];
 
 export function Header({ onOpenTerminal }: { onOpenTerminal: () => void }) {
@@ -56,11 +57,17 @@ export function Header({ onOpenTerminal }: { onOpenTerminal: () => void }) {
           <small>Sachin Akash</small>
         </Link>
         <nav className="desktop-nav" aria-label="Main navigation">
-          {navigation.map(([label, id]) => (
-            <a key={id} href={sectionHref(id)}>
-              {label}
-            </a>
-          ))}
+          {navigation.map(({ label, id, page }) =>
+            page ? (
+              <Link key={id} to={page}>
+                {label}
+              </Link>
+            ) : (
+              <a key={id} href={sectionHref(id)}>
+                {label}
+              </a>
+            ),
+          )}
         </nav>
         <div className="header-actions">
           <button
@@ -120,16 +127,23 @@ export function Header({ onOpenTerminal }: { onOpenTerminal: () => void }) {
               </button>
             </div>
             <nav>
-              {navigation.map(([label, id], index) => (
-                <a
-                  href={sectionHref(id)}
-                  key={id}
-                  onClick={() => setOpen(false)}
-                >
-                  <span>0{index + 1}</span>
-                  {label}
-                </a>
-              ))}
+              {navigation.map(({ label, id, page }, index) =>
+                page ? (
+                  <Link to={page} key={id} onClick={() => setOpen(false)}>
+                    <span>0{index + 1}</span>
+                    {label}
+                  </Link>
+                ) : (
+                  <a
+                    href={sectionHref(id)}
+                    key={id}
+                    onClick={() => setOpen(false)}
+                  >
+                    <span>0{index + 1}</span>
+                    {label}
+                  </a>
+                ),
+              )}
             </nav>
             <button
               className="terminal-prompt"

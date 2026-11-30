@@ -283,6 +283,9 @@ export function ProjectPage() {
                 {service.name} <ArrowRight size={15} />
               </Link>
             ))}
+            <Link to="/services">
+              All services <ArrowRight size={15} />
+            </Link>
           </nav>
         </section>
       )}

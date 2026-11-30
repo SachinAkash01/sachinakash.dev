@@ -40,8 +40,8 @@ export function ServicesPage() {
   return (
     <main id="main-content" className="inner-page">
       <Seo
-        title="Hire a Freelance Software Engineer & Web Developer in Sri Lanka — Sachin Akash"
-        description="Freelance software engineer and full-stack web developer in Colombo, Sri Lanka. Website development, web apps, React Native mobile apps, e-commerce, WordPress, APIs, and consulting for clients worldwide."
+        title="Services: Websites, Web Apps, Mobile Apps, E-commerce & APIs — Sachin Akash"
+        description="All the services Sachin Akash offers in one place: website development, web applications, React Native mobile apps, e-commerce stores, WordPress, API integration, and software consulting, with how projects run and what they include."
         path="/services"
         jsonLd={[
           {
