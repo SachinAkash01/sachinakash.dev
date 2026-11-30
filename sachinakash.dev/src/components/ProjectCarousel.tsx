@@ -28,12 +28,15 @@ export function ProjectCarousel({
   label: string;
 }) {
   const count = projects.length;
-  const clones = Math.min(MAX_VISIBLE, count);
-  const slides = [
-    ...projects.slice(-clones),
-    ...projects,
-    ...projects.slice(0, clones),
-  ];
+  // The looping copies are only added in the browser. The prerendered HTML
+  // (what search engines read) lists each project once, so the page is not
+  // padded with duplicate summaries. The app renders fresh on load rather
+  // than hydrating, so the two versions never need to match.
+  const clones = typeof window === "undefined" ? 0 : Math.min(MAX_VISIBLE, count);
+  // slice(-0) would return every project, so skip the copies when there are none.
+  const slides = clones
+    ? [...projects.slice(-clones), ...projects, ...projects.slice(0, clones)]
+    : projects;
 
   const [index, setIndex] = useState(clones);
   const indexRef = useRef(clones);

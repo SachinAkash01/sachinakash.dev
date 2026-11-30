@@ -393,7 +393,7 @@ export const servicePages: ServicePage[] = [
       {
         question: "Do you work with Ballerina and WSO2 products?",
         answer:
-          "Yes. I worked at WSO2 from 2023 to 2026 on Ballerina standard libraries, the Ballerina OpenAPI tool, connectors, and Devant, so I can help teams design, build, and troubleshoot Ballerina integrations.",
+          "Yes. I worked at WSO2 from 2023 to 2025 on Ballerina standard libraries, the Ballerina OpenAPI tool, connectors, and Devant, so I can help teams design, build, and troubleshoot Ballerina integrations.",
       },
       {
         question: "Can you document an existing API?",
@@ -411,11 +411,13 @@ export const servicePages: ServicePage[] = [
     metaDescription:
       "Independent software consulting: technology selection, system architecture, code and performance reviews, and delivery guidance for start-ups and growing businesses.",
     intro:
-      "Good technical decisions early save months later. I help founders and teams choose the right technology, plan architecture that can grow, review existing code and performance, and set up delivery practices, acting as a hands-on technical partner rather than a slide deck.",
+      "Good technical decisions early save months later. I help founders and teams choose the right technology, plan architecture that can grow, review existing code and performance, and set up delivery practices, acting as a hands-on technical partner rather than a slide deck. My advice comes from building things, not only planning them: at WSO2 I worked on developer tooling used by engineering teams around the world, reviewed code, wrote static analysis rules, and mentored interns, and at Evantra Labs I plan and deliver production websites and web applications for clients in travel, e-commerce, finance, education, and events.",
     audience: [
       "Non-technical founders planning a software product",
       "Businesses choosing between agencies, platforms, or a custom build",
       "Teams facing performance, reliability, or maintainability problems",
+      "Companies with an existing website or app that is slow, hard to change, or not bringing in enquiries",
+      "Organisations that need someone technical on their side when talking to vendors and agencies",
     ],
     deliverables: [
       {
@@ -429,6 +431,18 @@ export const servicePages: ServicePage[] = [
       {
         title: "Reviews and audits",
         text: "Code, security, SEO, and performance reviews with a prioritised list of fixes.",
+      },
+      {
+        title: "Build-or-buy advice",
+        text: "An honest comparison of off-the-shelf platforms such as WordPress or Shopify against a custom build, including running costs and what each choice locks you into.",
+      },
+      {
+        title: "Vendor and proposal reviews",
+        text: "A second opinion on agency quotes, technical proposals, and estimates, so you know what you are paying for before you sign.",
+      },
+      {
+        title: "Delivery and engineering practices",
+        text: "Git workflows, code review, automated deployment, environments, and documentation that let a small team ship safely and often.",
       },
     ],
     technologies: [
@@ -450,6 +464,21 @@ export const servicePages: ServicePage[] = [
         question: "Do you offer fractional CTO or tech lead support?",
         answer:
           "Yes. Through Evantra Labs I support businesses as an ongoing technical partner for architecture, hiring, vendor selection, and delivery oversight.",
+      },
+      {
+        question: "What does a consulting engagement look like?",
+        answer:
+          "Most start with a short call and a focused piece of work, such as an architecture plan, a technology recommendation, or an audit, delivered as a written report with clear next steps. Ongoing support is available afterwards if it helps.",
+      },
+      {
+        question: "Will you build what you recommend?",
+        answer:
+          "If you want me to, yes. You are also free to take the plan to your own team or another developer; the recommendations are written so anyone can act on them.",
+      },
+      {
+        question: "Do you work with teams outside Sri Lanka?",
+        answer:
+          "Yes. I work remotely with clients in Sri Lanka, Australia, Europe, and elsewhere, and keep calls and written updates to a schedule that suits your time zone.",
       },
     ],
   },
